@@ -1,7 +1,7 @@
-# How to setup this project
+# How to set up this project
 This step-by-step guide will help you set up this project for v-slice mod creation. Keep in mind, that there might be some bugs and you should use your head while following it.
 
-In case you stumble upon any problem, check [common issues](./issues.md) for potential solutions.
+In case you stumble upon any problem, check [common issues](https://github.com/mikolka9144/TTW/wiki/issues) for potential solutions.
 
 > TIP: if you have issues with your IDE, a simple restart fixes *most of* the problems
 
@@ -18,11 +18,11 @@ In case you stumble upon any problem, check [common issues](./issues.md) for pot
 2. Open project in **Vs code** or **VSCodium**
     - If prompted with `Do you trust the authors of the files in this folder?`, select "Yes, I trust the authors"
     - Under "Build and Run" start `Download Assets`
-        - if you can't see the output, see [here](./issues.md#i-ran-a-task-but-i-cant-see-any-output)
+        - if you can't see the output, see [here](https://github.com/mikolka9144/TTW/wiki/issues#i-ran-a-task-but-i-cant-see-any-output)
     - Search for `@recommended ` extensions to install necessary extensions and install them
 3. Open terminal within VsCode (using **Ctr+Shift+`**)
     - Check if `lime` command is available to you
-        - if not, check [here](./issues.md#command-lime-is-not-available)
+        - if not, check [here](https://github.com/mikolka9144/TTW/wiki/issues#command-lime-is-not-available)
     - Install `hmm` (run `haxelib --global install hmm` and then `haxelib --global run hmm setup`)
     - set target configuration in `Lime: Select Target Configuration` to your native platform (Windows,Linux or Mac)
     - Run `haxelib newrepo` to create a repo for dependencies
@@ -31,4 +31,4 @@ In case you stumble upon any problem, check [common issues](./issues.md) for pot
 4. Prepare the code
     - create "funkinGame" folder in the root directory and put into it a copy of V-slice compatible engine (on v0.4.1)
 
-And you *should* be good to go. Head over to [Getting started](Getting%20started.md) if you're unsure what to do next.
+And you *should* be good to go. Head over to [Getting Started](https://github.com/mikolka9144/TTW/wiki/Getting-started) if you're unsure what to do next.

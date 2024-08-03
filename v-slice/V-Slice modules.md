@@ -11,9 +11,9 @@ but it's also recommended to search things on your own (the game's code is locat
 
 Here's a list of documents containing some general knowledge about v-slice modding.
 
-- [`Scripted classes`](generic/hxc-files.md)
-- [`Animation types`](generic/anim-types.md)
-- [`Animations in .json files`](generic/animation.md)
+- [`Scripted classes`](https://github.com/mikolka9144/TTW/wiki/hxc-files)
+- [`Animation types`](https://github.com/mikolka9144/TTW/wiki/anim-types)
+- [`Animations in .json files`](https://github.com/mikolka9144/TTW/wiki/animation)
 
 ## Mod components
 
@@ -21,19 +21,19 @@ Mods can be split into different components. Some of them are just pure code whi
 but they can also be used without it. Here's a list of them:
 
 Purely scripted:
-- [`Flixel native components`](./components/haxe-natives.md)
-- [`Modules`](components/module.md)
-- [`Song Event`](components/song-event.md)
-- [`Custom states`](components/states.md)
+- [`Flixel native components`](https://github.com/mikolka9144/TTW/wiki/haxe-natives)
+- [`Modules`](https://github.com/mikolka9144/TTW/wiki/module)
+- [`Song Event`](https://github.com/mikolka9144/TTW/wiki/song-event)
+- [`Custom states`](https://github.com/mikolka9144/TTW/wiki/states)
 
 Possible to extend with code:
-- [`Characters`](components/characters.md)
-- [`Levels`](components/level.md)
-- [`Songs`](components/song.md)
-- [`Stages`](components/stage.md)
+- [`Characters`](https://github.com/mikolka9144/TTW/wiki/characters)
+- [`Levels`](https://github.com/mikolka9144/TTW/wiki/level)
+- [`Songs`](https://github.com/mikolka9144/TTW/wiki/song)
+- [`Stages`](https://github.com/mikolka9144/TTW/wiki/stage)
 
 Unusable
-- [`Albums`](components/albums.md)
+- [`Albums`](https://github.com/mikolka9144/TTW/wiki/albums)
 
 Not documented yet:
 - ScriptedBopper
